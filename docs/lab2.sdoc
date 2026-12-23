@@ -1,0 +1,51 @@
+[DOCUMENT]
+TITLE: Lab 2 - Problem Statement and Vision
+
+[SECTION]
+TITLE: Problem Statement
+
+[TEXT]
+STATEMENT: >>>
+At the start of every semester, students stand in long queues at department offices to confirm their courses. Timetables clash, seats fill without notice, and students visit many offices to learn which courses are still open. Staff check paper lists by hand, so mistakes are common and corrections take days. Students from far areas lose classes while travelling for small confirmations, and nobody knows the true seat position until it is too late.
+<<<
+
+[SECTION]
+TITLE: Vision
+
+[TEXT]
+STATEMENT: >>>
+Students and staff should know course seats, timetable clashes, and confirmation status clearly and quickly, so registration finishes in one visit without queues, repeated travel, or manual errors.
+<<<
+
+[SECTION]
+TITLE: Objectives
+
+[REQUIREMENT]
+UID: OBJ-01
+TITLE: Reduce registration time
+STATEMENT: >>>
+Reduce average registration confirmation time from 2 days to 30 minutes within one semester.
+<<<
+
+[REQUIREMENT]
+UID: OBJ-02
+TITLE: Reduce timetable clashes
+STATEMENT: >>>
+Reduce timetable clash cases from about 40 per semester to fewer than 5 per semester.
+<<<
+
+[REQUIREMENT]
+UID: OBJ-03
+TITLE: Reduce manual errors
+STATEMENT: >>>
+Reduce wrong course entries from about 25 per semester to fewer than 3 per semester.
+<<<
+
+[SECTION]
+TITLE: Scope
+
+[TEXT]
+STATEMENT: >>>
+In scope: course list, seat availability, student course selection, timetable clash checking, confirmation status.
+Out of scope: fee payment, hostel allotment, transport, exam results, teacher salary.
+<<<

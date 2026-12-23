@@ -1,0 +1,132 @@
+[DOCUMENT]
+TITLE: Lab 3 - Stakeholder Register
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: STAKEHOLDER
+  FIELDS:
+    - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+    - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+    - TITLE: CATEGORY
+    TYPE: String
+    REQUIRED: True
+    - TITLE: INTEREST
+    TYPE: String
+    REQUIRED: True
+    - TITLE: INFLUENCE
+    TYPE: String
+    REQUIRED: True
+    - TITLE: CONCERNS
+    TYPE: String
+    REQUIRED: True
+    - TITLE: STRATEGY
+    TYPE: String
+    REQUIRED: True
+
+[SECTION]
+TITLE: Stakeholders
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Student
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: I stand in line all day and still do not get my course.
+STRATEGY: Interview and test with students.
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: Department Clerk
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Paper lists change daily and students blame me for mistakes.
+STRATEGY: Observe daily work and ask about pain points.
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Head of Department
+CATEGORY: Sponsor
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Classes start late because registration is not finished.
+STRATEGY: Weekly progress meeting.
+
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Teacher
+CATEGORY: User
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: My class list keeps changing in the first two weeks.
+STRATEGY: Ask for final list date needs.
+
+[STAKEHOLDER]
+UID: STK-05
+TITLE: Registrar Office
+CATEGORY: Regulator
+INTEREST: Medium
+INFLUENCE: High
+CONCERNS: Rules for credit hours must not be broken.
+STRATEGY: Confirm rules in writing.
+
+[STAKEHOLDER]
+UID: STK-06
+TITLE: IT Support
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: Students forget passwords and come to us for everything.
+STRATEGY: Plan support process early.
+
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Parent
+CATEGORY: Affected Party
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: My son travels to university again and again for one signature.
+STRATEGY: Inform through student notices.
+
+[STAKEHOLDER]
+UID: STK-08
+TITLE: Timetable Officer
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Two classes are put in the same room at the same time.
+STRATEGY: Include in clash checking discussion.
+
+[STAKEHOLDER]
+UID: STK-09
+TITLE: Finance Office
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: Medium
+CONCERNS: A student with unpaid dues should not be confirmed.
+STRATEGY: Confirm dues rule only.
+
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Class Representative
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Everyone asks me, but I also have no correct information.
+STRATEGY: Use as student feedback channel.
+
+[SECTION]
+TITLE: Power Interest Grid
+
+[TEXT]
+STATEMENT: >>>
+High power, high interest: STK-03 Head of Department, because he approves and suffers delay. STK-08 Timetable Officer, because he controls rooms and times.
+High power, low interest: STK-05 Registrar, because rules are his but daily work is not. STK-09 Finance, because dues rule matters only at confirmation.
+Low power, high interest: STK-01 Student, because he suffers most but decides nothing. STK-02 Clerk, because daily work is his. STK-10 Class Representative, because students ask him daily.
+Low power, low interest: STK-07 Parent, because he is affected only through travel cost. STK-04 Teacher and STK-06 IT Support are medium, kept informed.
+<<<

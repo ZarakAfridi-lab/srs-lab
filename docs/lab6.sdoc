@@ -1,0 +1,180 @@
+[DOCUMENT]
+TITLE: Lab 6 - Mock Interview and Draft Needs
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+    - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+    - TITLE: STATUS
+    TYPE: String
+    REQUIRED: True
+    - TITLE: SOURCE
+    TYPE: String
+    REQUIRED: True
+    - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+    - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+
+[SECTION]
+TITLE: Interview Record INT-01
+
+[TEXT]
+STATEMENT: >>>
+ID: INT-01. Date: 23-12-2026. Participant role: Student, 5th semester. Consent noted: yes, notes only.
+Raw notes: queued from 9am, course full by his turn, visited 3 offices, timetable clash found after 2 days.
+Verbatim needs: I just want to know before coming if a seat is left. Do not make me run between offices.
+<<<
+
+[SECTION]
+TITLE: Draft Needs
+
+[REQUIREMENT]
+UID: NEED-01
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: See open seats
+STATEMENT: >>>
+Student can see remaining seats before selecting a course.
+<<<
+
+[REQUIREMENT]
+UID: NEED-02
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Clash warning
+STATEMENT: >>>
+Student is warned about timetable clash at selection time.
+<<<
+
+[REQUIREMENT]
+UID: NEED-03
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Confirmation status
+STATEMENT: >>>
+Student can see confirmed or waiting status.
+<<<
+
+[REQUIREMENT]
+UID: NEED-04
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Course list by semester
+STATEMENT: >>>
+Student sees only courses offered this semester.
+<<<
+
+[REQUIREMENT]
+UID: NEED-05
+STATUS: Draft
+SOURCE: Registrar STK-05
+TITLE: Credit hour check
+STATEMENT: >>>
+Selection stops if credit hour limit is crossed.
+<<<
+
+[REQUIREMENT]
+UID: NEED-06
+STATUS: Draft
+SOURCE: Clerk STK-02
+TITLE: Seat update by clerk
+STATEMENT: >>>
+Clerk can update seat numbers.
+<<<
+
+[REQUIREMENT]
+UID: NEED-07
+STATUS: Draft
+SOURCE: Teacher STK-04
+TITLE: Final class list
+STATEMENT: >>>
+Teacher gets final class list before classes.
+<<<
+
+[REQUIREMENT]
+UID: NEED-08
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Waiting list
+STATEMENT: >>>
+Student joins waiting list when course is full.
+<<<
+
+[REQUIREMENT]
+UID: NEED-09
+STATUS: Draft
+SOURCE: Finance STK-09
+TITLE: Dues status check
+STATEMENT: >>>
+Confirmation checks dues cleared status.
+<<<
+
+[REQUIREMENT]
+UID: NEED-10
+STATUS: Draft
+SOURCE: Timetable Officer STK-08
+TITLE: Room clash check
+STATEMENT: >>>
+Same room and time clash is flagged.
+<<<
+
+[REQUIREMENT]
+UID: NEED-11
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Change course
+STATEMENT: >>>
+Student can change a course before deadline.
+<<<
+
+[REQUIREMENT]
+UID: NEED-12
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Deadline notice
+STATEMENT: >>>
+Student sees registration deadline clearly.
+<<<
+
+[REQUIREMENT]
+UID: NEED-13
+STATUS: Draft
+SOURCE: Clerk STK-02
+TITLE: Print confirmation
+STATEMENT: >>>
+Clerk can print confirmation slip.
+<<<
+
+[REQUIREMENT]
+UID: NEED-14
+STATUS: Draft
+SOURCE: INT-01 Student
+TITLE: Search course
+STATEMENT: >>>
+Student can search course by name or code.
+<<<
+
+[REQUIREMENT]
+UID: NEED-15
+STATUS: Draft
+SOURCE: Registrar STK-05
+TITLE: History record
+STATEMENT: >>>
+Past registration record is kept.
+<<<
+
+[SECTION]
+TITLE: Conflict Flags
+
+[TEXT]
+STATEMENT: >>>
+Conflict 1: Students want late course change, teachers want final list early.
+Conflict 2: Students want confirmation without dues check, Finance wants dues cleared first.
+Conflict 3: Clerk wants manual seat control, students want live seat numbers.
+<<<

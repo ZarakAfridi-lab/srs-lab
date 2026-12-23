@@ -1,0 +1,22 @@
+[DOCUMENT]
+TITLE: Lab 4 - Context Diagram and Scope
+
+[SECTION]
+TITLE: Context Diagram
+
+[TEXT]
+STATEMENT: >>>
+.. image:: _assets/context.svg
+Actors match Lab 3: Student STK-01, Department Clerk STK-02, Teacher STK-04. External records are Registrar STK-05 and Finance STK-09.
+<<<
+
+[SECTION]
+TITLE: Scope
+
+[TEXT]
+STATEMENT: >>>
+In scope: course selection, seat checking, clash checking, confirmation, class list.
+Out of scope: fee payment, hostel, transport, results.
+Assumptions: course list and seat numbers are given by departments before semester starts. Students have university ID.
+Constraints: credit hour rules of Registrar must be followed. Registration must finish before classes start.
+<<<

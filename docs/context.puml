@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor Student as STK01
+actor "Department Clerk" as STK02
+actor Teacher as STK04
+rectangle "Course Registration System" as SYS
+rectangle "Registrar Records" as REG
+rectangle "Finance Records" as FIN
+STK01 --> SYS : selected courses
+SYS --> STK01 : confirmation status
+STK02 --> SYS : course seats update
+SYS --> STK04 : final class list
+SYS --> REG : registration record
+REG --> SYS : credit hour rules
+FIN --> SYS : dues cleared status
+@enduml
